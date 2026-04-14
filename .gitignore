@@ -1,0 +1,71 @@
+# Glacier Inventory — monorepo root
+
+# Secrets & local environment (templates stay tracked — see negation rules below)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+frontend/.env.local
+frontend/.env*.local
+
+# Allow committing example env files
+!.env.example
+!**/.env.example
+!**/.env*.example
+
+# Dependencies
+node_modules/
+**/node_modules/
+# mongodb-memory-server caches full mongod binaries here (~140MB+) — never commit
+**/.cache/mongodb-memory-server/
+
+# Logs & debug
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+
+# Test / coverage
+coverage/
+.nyc_output/
+**/.jest-cache/
+
+# Build output
+dist/
+build/
+**/out/
+
+# Next.js (frontend)
+frontend/.next/
+frontend/out/
+frontend/.vercel
+.vercel
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE & editors
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+*~
+
+# Certificates & keys
+*.pem
+*.key
+
+# Misc
+.cache/
+.turbo/
+*.tsbuildinfo
+
+# Optional: local MongoDB data directory if you run mongod with --dbpath here
+# mongodb-data/

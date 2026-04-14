@@ -1,0 +1,10 @@
+# Backend (Express) — also covered by ../.gitignore when using monorepo root
+
+node_modules/
+.env
+.env.*
+!.env.example
+coverage/
+*.log
+npm-debug.log*
+.DS_Store
